@@ -1,0 +1,23 @@
+name: flutter_maper
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^8.2.2        # แพ็กเกจแสดงแผนที่
+  latlong2: ^0.9.1           # สำหรับจัดการพิกัด ละติจูด/ลองจิจูด
+  geolocator: ^14.0.2        # สำหรับเข้าถึง GPS
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
